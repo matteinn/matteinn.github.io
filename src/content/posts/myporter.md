@@ -13,7 +13,7 @@ A few old friends and I have been hosts ourselves for a while, so we know the dr
 
 What really made the idea click was someone we know who manages 13 apartments in the same building. Multiply those same questions by 13 units and guests speaking half a dozen different languages, and you get a daily flood of near-identical messages that no single person can keep up with without it becoming a full-time job.
 
-Being engineers, our first instinct wasn't "let's hire someone to answer messages", it was "let's automate the boring 90% of it". That's how [MyPorter](https://myporter.ai?utm_source=matteinn) started.
+Being engineers, our first instinct wasn't "let's hire someone to answer messages", it was "let's automate the boring 90% of it". That's how [MyPorter](https://www.myporteritalia.it/en/?utm_source=matteinn) started.
 
 ## Why WhatsApp
 
@@ -36,4 +36,4 @@ We tested it on our own properties first, mostly because it was the fastest way 
 
 ## Where it's at
 
-It's live, other hosts started asking for access once they saw it running on our listings, and we're still very much in the stage of tightening the escalation logic and expanding what the assistant can be trusted to answer on its own. If you're renting out a property and drowning in the same repetitive messages we were, have a look at [myporter.ai](https://myporter.ai?utm_source=matteinn).
+It's live, other hosts started asking for access once they saw it running on our listings, and we're still very much in the stage of tightening the escalation logic and expanding what the assistant can be trusted to answer on its own. If you're renting out a property and drowning in the same repetitive messages we were, have a look at [myporteritalia.it](https://www.myporteritalia.it/en/?utm_source=matteinn).
